@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué prefieres? | Anime</title>
+    <link rel="stylesheet" href="anime.css">
+    <link rel="icon" type="image/png" href="Imágenes/logo.png">
+</head>
+
+<body>
+
+    <header class="encabezado">
+    <div class="brillo brillo-uno">①</div>
+    <div class="brillo brillo-dos">②</div>
+    <p class="sobre-titulo">HOY, TU DECIDES.</p>
+    <h1>¿Qué <span>prefieres?</span> <b></b></h1>
+    <p class="subtitulo">Pelea de inválidos mentales :)))).</p>
+  </header>
+
+    <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="#personajes">Personajes</a>
+        <a href="#animes">Animes</a>
+        <a href="#villanos">Villanos</a>
+    </nav>
+
+    <main class="contenedor">
+
+    <section class="introduccion">
+        <h2>¡Elige tu favorito!</h2>
+        <p>
+            Dos opciones, una decisión difícil.
+            Vota por tu favorito y descubre quién gana.
+        </p>
+    </section>
+
+
+    <section id="personajes" class="categoria">
+        <h2>01. Personajes</h2>
+        <p class="descripcion">¿Quién ganaría tu voto?</p>
+
+        <div class="opciones">
+
+            <article class="tarjeta">
+                <img src="Imágenes/gojo.jpeg"
+                alt="Gojo">
+                <h3>Satoru Gojo</h3>
+                <p>Jujutsu Kaisen</p>
+                <button onclick="votar('gojo')">Votar</button>
+                <p id="resultado-gojo" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/levi.jpeg"
+                alt="Levi">
+                <h3>Levi Ackerman</h3>
+                <p>Attack on Titan</p>
+                <button onclick="votar('levi')">Votar</button>
+                <p id="resultado-levi" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/luffy.jpeg"
+                alt="Luffy">
+                <h3>Monkey D. Luffy</h3>
+                <p>One Piece</p>
+                <button onclick="votar('luffy')">Votar</button>
+                <p id="resultado-luffy" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/naruto.jpeg"
+                alt="Naruto">
+                <h3>Naruto Uzumaki</h3>
+                <p>Naruto</p>
+                <button onclick="votar('naruto')">Votar</button>
+                <p id="resultado-naruto" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/goku.jpeg"
+                alt="Goku">
+                <h3>Goku</h3>
+                <p>Dragon Ball</p>
+                <button onclick="votar('goku')">Votar</button>
+                <p id="resultado-goku" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/moon.jpeg"
+                alt="Sailor Moon">
+                <h3>Sailor Moon</h3>
+                <p>Sailor Moon</p>
+                <button onclick="votar('sailor')">Votar</button>
+                <p id="resultado-sailor" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/zoro.jpeg"
+                alt="Zoro">
+                <h3>Roronoa Zoro</h3>
+                <p>One Piece</p>
+                <button onclick="votar('zoro')">Votar</button>
+                <p id="resultado-zoro" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/sasuke.jpeg"
+                alt="Sasuke">
+                <h3>Sasuke Uchiha</h3>
+                <p>Naruto</p>
+                <button onclick="votar('sasuke')">Votar</button>
+                <p id="resultado-sasuke" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/light.jpeg"
+                alt="Light Yagami">
+                <h3>Light Yagami</h3>
+                <p>Death Note</p>
+                <button onclick="votar('light')">Votar</button>
+                <p id="resultado-light" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/L.jpeg"
+                alt="L">
+                <h3>L</h3>
+                <p>Death Note</p>
+                <button onclick="votar('l')">Votar</button>
+                <p id="resultado-l" class="resultado">0 votos</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="animes" class="categoria">
+        <h2>02. Animes</h2>
+        <p class="descripcion">¿Cuál prefieres ver?</p>
+
+        <div class="opciones">
+
+            <article class="tarjeta2">
+                <img src="Imágenes/icono1.jpeg"
+                alt="Naruto">
+                <h3>Naruto</h3>
+                <p>Una historia de ninjas y amistad.</p>
+                <button onclick="votar('narutoAnime')">Votar</button>
+                <p id="resultado-narutoAnime" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta2">
+                <img src="Imágenes/icono2.jpeg"
+                alt="One Piece">
+                <h3>One Piece</h3>
+                <p>Una aventura en busca del tesoro.</p>
+                <button onclick="votar('onepiece')">Votar</button>
+                <p id="resultado-onepiece" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta2">
+                <img src="Imágenes/icono3.jpeg"
+                alt="Jujutsu Kaisen">
+                <h3>Jujutsu Kaisen</h3>
+                <p>Hechiceros y maldiciones.</p>
+                <button onclick="votar('jujutsu')">Votar</button>
+                <p id="resultado-jujutsu" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta2">
+                <img src="Imágenes/icono4.jpeg"
+                alt="Demon Slayer">
+                <h3>Demon Slayer</h3>
+                <p>Una aventura de cazadores de demonios.</p>
+                <button onclick="votar('demonslayer')">Votar</button>
+                <p id="resultado-demonslayer" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta2">
+                <img src="Imágenes/icono5.jpeg"
+                alt="Attack on Titan">
+                <h3>Attack on Titan</h3>
+                <p>Una historia llena de misterios.</p>
+                <button onclick="votar('attack')">Votar</button>
+                <p id="resultado-attack" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta2">
+                <img src="Imágenes/icono6.jpeg"
+                alt="Death Note">
+                <h3>Death Note</h3>
+                <p>Un juego de inteligencia y misterio.</p>
+                <button onclick="votar('deathnote')">Votar</button>
+                <p id="resultado-deathnote" class="resultado">0 votos</p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <section id="villanos" class="categoria">
+        <h2>03. Villanos</h2>
+        <p class="descripcion">¿Quién es tu favorito?</p>
+
+        <div class="opciones">
+
+            <article class="tarjeta">
+                <img src="Imágenes/sukuna.jpeg"
+                alt="Sukuna">
+                <h3>Ryomen Sukuna</h3>
+                <p>Jujutsu Kaisen</p>
+                <button onclick="votar('sukuna')">Votar</button>
+                <p id="resultado-sukuna" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/madara.jpeg"
+                alt="Madara">
+                <h3>Madara Uchiha</h3>
+                <p>Naruto</p>
+                <button onclick="votar('madara')">Votar</button>
+                <p id="resultado-madara" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/johan.jpeg"
+                alt="Johan Liebert">
+                <h3>Johan Liebert</h3>
+                <p>Monster</p>
+                <button onclick="votar('johan')">Votar</button>
+                <p id="resultado-johan" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/gaara.jpeg"
+                alt="Gaara">
+                <h3>Gaara</h3>
+                <p>Naruto </p>
+                <button onclick="votar('lightVillano')">Votar</button>
+                <p id="resultado-lightVillano" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/toga.jpeg"
+                alt="Himiko Toga">
+                <h3>Himiko Toga</h3>
+                <p>My Hero Academia</p>
+                <button onclick="votar('toga')">Votar</button>
+                <p id="resultado-toga" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/curious.jpeg"
+                alt="Curious">
+                <h3>Curious</h3>
+                <p>My Hero Academia</p>
+                <button onclick="votar('curious')">Votar</button>
+                <p id="resultado-curious" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/pain.jpeg"
+                alt="Pain">
+                <h3>Pain</h3>
+                <p>Naruto</p>
+                <button onclick="votar('pain')">Votar</button>
+                <p id="resultado-pain" class="resultado">0 votos</p>
+            </article>
+
+            <article class="tarjeta">
+                <img src="Imágenes/hanzo.jpeg"
+                alt="Hanzo">
+                <h3>Hanzo</h3>
+                <p>Naruto</p>
+                <button onclick="votar('hanzo')">Votar</button>
+                <p id="resultado-hanzo" class="resultado">0 votos</p>
+            </article>
+
+        </div>
+    </section>
+
+
+</main>
+
+    <footer>
+        <p>¿Qué prefieres? | Edicion Anime</p>
+    </footer>
+
+    <script src="anime.js"></script>
+
+</body>
+</html>

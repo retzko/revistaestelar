@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8eaf0;
+    color: #301522;
+}
+
+nav 
+{
+    background-color: #301522;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0%;
+    z-index: 100;
+}
+
+nav a 
+{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #e7b9cc;
+}
+
+.inicio
+{
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.inicio h1 {
+    color: #411a2d;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.inicio p {
+    color: #684455;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 850px;
+    margin: auto;
+}
+
+main {
+    width: 90%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+.seccion {
+    margin-bottom: 65px;
+    scroll-margin-top: 85px;
+}
+
+.seccion h2 {
+    color: #411a2d;
+    font-size: 29px;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+.noticia-principal {
+    display: flex;
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #d9bdca;
+    margin-bottom: 30px;
+}
+
+.noticia-principal > img {
+    width: 450px;
+    min-height: 400px;
+    object-fit: cover;
+}
+
+.contenido-noticia {
+    padding: 25px;
+}
+
+.noticia-principal .contenido-noticia {
+    width: 57%;
+}
+
+.categoria {
+    display: inline-block;
+    color: #9b5272;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    margin-bottom: 10px;
+}
+
+.contenido-noticia h3,
+.musica-texto h3 {
+    color: #411a2d;
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.contenido-noticia p,
+.musica-texto p {
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 14px;
+}
+
+.fecha {
+    display: block;
+    color: #98677d;
+    font-size: 13px;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.cine-secundarias {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.noticia-cine {
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #d9bdca;
+}
+
+.noticia-cine > img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.noticia-cine .contenido-noticia h3 {
+    font-size: 20px;
+}
+
+.noticia-cine .contenido-noticia p {
+    font-size: 14px;
+}
+
+.redes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.noticia-redes {
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #d9bdca;
+}
+
+.noticia-redes > img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.noticia-redes .contenido-noticia h3 {
+    font-size: 20px;
+}
+
+.noticia-redes .contenido-noticia p {
+    font-size: 14px;
+}
+
+.musica-principal {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #d9bdca;
+    margin-bottom: 30px;
+}
+
+.musica-imagen {
+    width: 100%;
+    height: 400px;
+}
+
+.musica-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.musica-texto {
+    padding: 28px 35px;
+}
+
+.musica-texto h3 {
+    font-size: 25px;
+}
+
+.musica-secundarias {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.noticia-musica {
+    display: flex;
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #d9bdca;
+}
+
+.noticia-musica > img {
+    width: 35%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+.noticia-musica .contenido-noticia {
+    width: 65%;
+}
+
+.noticia-musica .contenido-noticia h3 {
+    font-size: 21px;
+}
+
+footer {
+    background-color: #301522;
+    color: white;
+    text-align: center;
+    padding: 50px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+
+    main {
+        width: 94%;
+    }
+
+    .noticia-principal {
+        flex-direction: column;
+    }
+
+    .noticia-principal > img {
+        width: 100%;
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .noticia-principal .contenido-noticia {
+        width: 100%;
+    }
+
+    .cine-secundarias,
+    .redes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .noticia-musica {
+        flex-direction: column;
+    }
+
+    .noticia-musica > img {
+        width: 100%;
+        min-height: 250px;
+        height: 250px;
+    }
+
+    .noticia-musica .contenido-noticia {
+        width: 100%;
+    }
+
+    .musica-imagen {
+        height: 300px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .inicio {
+        padding: 28px 20px;
+    }
+
+    .inicio h1 {
+        font-size: 29px;
+    }
+
+    .inicio p {
+        font-size: 15px;
+    }
+
+    nav {
+        gap: 20px;
+        padding: 16px 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .seccion h2 {
+        font-size: 25px;
+    }
+
+    .contenido-noticia {
+        padding: 20px;
+    }
+
+    .contenido-noticia h3,
+    .musica-texto h3 {
+        font-size: 20px;
+    }
+
+    .contenido-noticia p,
+    .musica-texto p {
+        font-size: 14px;
+    }
+
+    .musica-texto {
+        padding: 22px;
+    }
+}

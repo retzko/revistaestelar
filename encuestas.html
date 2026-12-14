@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<head>
+<title>Encuestas |</title>
+<link rel="stylesheet" href="principalestilo.css"></head>
+<link rel="icon" type="image/png" href="Imágenes/logo.png">
+<body>
+<header>
+<h1>Encuesta</h1>
+<p>Vota, compara opiniones y descubre qué piensa la comunidad.</p>
+</header>
+<nav>
+    <a href="index.html">Inicio</a>
+</nav>
+<main>
+<section>
+<h2>¿Qué se comenta en internet?</h2>
+<p>Las encuestas reúnen opiniones sobre hábitos 
+digitales y entretenimiento. Sus resultados muestran únicamente las respuestas de quienes
+participan; no representan necesariamente a toda la población.</p>
+<h2>Encuesta rápida</h2>
+<form id ="formularioEncuesta".onsubmit="event.preventDefault();document.getElementById('resultado').textContent='¡Gracias por participar!.';">
+   
+ <div class="pregunta">
+<label>1. ¿Qué red social utilizas más?</label></div>
+<label><input type="radio" name="red"> TikTok</label>
+<label><input type="radio" name="red"> Instagram</label>
+<label><input type="radio" name="red"> YouTube</label>
+<label><input type="radio" name="red"> Otra</label>
+
+
+ <div class="pregunta">
+<label>2. ¿Qué contenido te aparece más?</label></div>
+<label><input type="radio" name="tipo"> Memes y humor</label>
+<label><input type="radio" name="tipo"> Música y bailes</label>
+<label><input type="radio" name="tipo"> Entretenimiento y temas virales</label
+><label><input type="radio" name="tipo"> Tutoriales</label>
+
+
+<div class="pregunta">
+<label>3. ¿Qué haces cuando ves un rumor?</label></div>
+<label><input type="radio" name="rumor"> Busco fuentes confiables</label>
+<label><input type="radio" name="rumor"> Espero más información</label>
+<label><input type="radio" name="rumor"> No lo comparto</label>
+
+
+<div class="pregunta">
+<label>4. ¿Qué tema te interesa más?</div>
+<label><input type="radio" name="tema"> Creadores de contenido</label>
+<label><input type="radio" name="tema"> Series y música</label>
+<label><input type="radio" name="tema"> Tendencias y memes</label>
+<label><input type="radio" name="tema"> Relaciones y vida digital</label>
+
+
+<button>Enviar mis respuestas</button><p id="resultado"></p>
+</form></section>
+<section><h2>Temas para debatir</h2>
+<article><h3>¿Se debe creer todo lo viral?</h3>
+<p>No. Una publicación puede estar incompleta,editada o fuera de contexto. 
+Lo responsable es buscar la fuente original y esperar información confiable.</p>
+</article>
+<article>
+<h3>¿Es necesario compartir cada momento?</h3>
+<p>No. Cada persona decide qué publica.
+También es válido mantener momentos y experiencias en privado.</p>
+</article>
+<article>
+<h3>¿Los comentarios influyen en las tendencias?</h3>
+<p>Las reacciones y veces que se comparte una publicación pueden ayudar a que un tema llegue a más personas.</p>
+</article>
+</section>
+</main>
+<footer>
+        <p>Revista Estelar · 2026</p>
+        <br>
+        <p>© Encuestas. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

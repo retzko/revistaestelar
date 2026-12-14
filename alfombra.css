@@ -1,0 +1,280 @@
+body
+{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8eaf0;
+    color: #301522;
+}
+
+html
+{
+    scroll-behavior: smooth;
+    scroll-padding-top: 65px;
+}
+
+h1
+{
+    text-align: center;
+    font-size: 50px;
+    color: #411a2d;
+}
+
+nav
+{
+    background-color: #301522;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a
+{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.inicio
+{
+    font-size: 18px;
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+h2
+{
+    text-align: center;
+    font-size: 40px;
+    color: #411a2d;
+}
+
+.galeria-alfombra
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 0px 60px;
+}
+
+.galeria-alfombra img
+{
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center 10%;
+    border-radius: 10px;
+}
+
+.informacion-gala
+{
+    background-color: white;
+    margin: 25px 60px 45px;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 10px #d9bdca;
+}
+
+.informacion-gala h3
+{
+    font-size: 27px;
+    color: #411a2d;
+    margin: 0px 0px 15px;
+}
+
+.informacion-gala p
+{
+    font-size: 18px;
+    margin: 10px 0px;
+    line-height: 1.6;
+}
+
+.informacion-gala .descripcion-gala
+{
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #e5cbd7;
+    text-align: justify;
+    line-height: 1.7;
+}
+
+#votos
+{
+    padding: 20px 0px 40px;
+}
+
+#votos .texto p
+{
+    font-size: 18px;
+    text-align: center;
+    background-color: white;
+    margin: 0px 60px 35px;
+    padding: 25px 30px;
+    line-height: 1.7;
+    border-radius: 0px 0px 10px 10px;
+    box-shadow: 0px 3px 10px #d9bdca;
+}
+
+.tarjeta-votacion
+{
+    background-color: white;
+    max-width: 1200px;
+    width: calc(100% - 80px);
+    box-sizing: border-box;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 10px #d9bdca;
+}
+
+.tarjeta-votacion h3
+{
+    font-size: 27px;
+    color: #411a2d;
+    margin: 5px 0px 25px;
+    text-align: center;
+}
+
+.opciones-votacion
+{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.opcion-voto
+{
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.boton-voto
+{
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.boton-voto img
+{
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.boton-voto:hover img
+{
+    transform: scale(1.03);
+    box-shadow: 0px 4px 12px #c99bad;
+}
+
+.opcion-voto h4
+{
+    color: #411a2d;
+    font-size: 25px;
+    margin: 15px 0px 5px;
+    text-align: center;
+}
+
+.opcion-voto .contador-votos
+{
+    color: #8c526d;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 5px 0px;
+    text-align: center;
+}
+
+footer 
+{
+    background-color: #301522;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px)
+{
+
+    .inicio
+    {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h2
+    {
+        font-size: 30px;
+    }
+
+    .galeria-alfombra
+    {
+        grid-template-columns: 1fr;
+        margin: 0px 20px;
+    }
+
+    .galeria-alfombra img
+    {
+        height: 350px;
+    }
+
+    .informacion-gala
+    {
+        margin: 25px 20px;
+        padding: 20px;
+    }
+
+    #votos .texto p
+    {
+        margin: 0px 20px 25px;
+        padding: 20px;
+    }
+
+    .tarjeta-votacion
+    {
+        width: calc(100% - 40px);
+        margin: 25px auto;
+        padding: 15px;
+    }
+
+    .tarjeta-votacion h3
+    {
+        font-size: 19px;
+    }
+
+    .opciones-votacion
+    {
+        gap: 10px;
+    }
+
+    .opcion-voto
+    {
+        padding: 5px;
+    }
+
+    .boton-voto img
+    {
+        height: 230px;
+    }
+
+    .opcion-voto h4
+    {
+        font-size: 16px;
+    }
+
+}

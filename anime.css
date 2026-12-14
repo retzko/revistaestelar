@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff8fa;
+    color: #44232f;
+    font-family: Arial, sans-serif;
+}
+
+/* la cabeza */
+
+.encabezado {
+  min-height: 310px;
+  padding: 55px 20px 45px;
+  text-align: center;
+  color: white;
+  background: radial-gradient(circle at 15% 20%, #a64e73 0, transparent 25%),
+  linear-gradient(135deg, #630000, #370a72 65%, #12045f);
+  position: relative;
+  overflow: hidden;
+}
+
+.sobre-titulo {
+  color: #ffffff;
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.encabezado h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 7vw, 68px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.encabezado h1 span {
+  color: #e9e9e9;
+}
+
+.encabezado h1 b {
+  color: #f9dce7;
+  font-size: .62em;
+  letter-spacing: 1px;
+}
+
+.subtitulo {
+  color: #f6dce6;
+  margin: 13px 0 23px;
+  font-size: 14px;
+  letter-spacing: .4px;
+}
+
+.brillo {
+  position: absolute;
+  color: #f8c7d9;
+  opacity: .65;
+  font-size: 35px;
+}
+
+.brillo-uno { 
+    left: 12%; top: 35%; 
+}
+.brillo-dos { 
+    right: 13%; bottom: 24%; font-size: 45px; 
+}
+
+/* menu */
+
+.menu {
+    background-color: #f3dce5;
+    padding: 17px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #68283f;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #b34d70;
+}
+
+
+.contenedor {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+
+.introduccion {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.introduccion h2 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    color: #68283f;
+    margin-bottom: 12px;
+}
+
+.introduccion p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+    color: #75515e;
+}
+
+.categoria {
+    padding: 35px 0;
+    scroll-margin-top: 75px;
+}
+
+.categoria h2 {
+    color: #68283f;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.descripcion {
+    color: #9a6678;
+    margin-bottom: 22px;
+}
+
+
+.opciones {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    background-color: white;
+    border: 1px solid #efd5df;
+    border-radius: 13px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(104, 40, 63, 0.08);
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 15px;
+}
+
+.tarjeta2 img {
+    width: 102%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 15px;
+}
+
+.tarjeta2 {
+    background-color: white;
+    border: 1px solid #efd5df;
+    border-radius: 13px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(104, 40, 63, 0.08);
+    transition: 0.3s;
+}
+
+.tarjeta h3 {
+    color: #68283f;
+    margin-bottom: 7px;
+    font-size: 21px;
+}
+
+.tarjeta p {
+    color: #8c6573;
+    margin-bottom: 13px;
+}
+
+
+.tarjeta button {
+    background-color: #8b3656;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tarjeta button:hover {
+    background-color: #b65378;
+}
+
+.tarjeta button:disabled {
+    background-color: #bda1ab;
+    cursor: not-allowed;
+}
+
+
+.tarjeta .resultado {
+    margin-top: 13px;
+    font-weight: bold;
+    color: #68283f;
+}
+
+
+.nota {
+    background-color: #f3dce5;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    margin: 35px 0;
+}
+
+.nota p {
+    margin-bottom: 15px;
+    color: #68283f;
+}
+
+.reiniciar {
+    background-color: #68283f;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.reiniciar:hover {
+    background-color: #9a4563;
+}
+
+
+footer {
+    background-color: #68283f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 650px) {
+
+    .opciones {
+        grid-template-columns: 1fr;
+    }
+
+    .menu a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .encabezado h1 {
+        font-size: 30px;
+    }
+
+}

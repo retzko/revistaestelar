@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<head>
+    <title> Revista Estelar </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pagprincipal.css">
+    <link rel="icon" type="image/png" href="Imágenes/logo.png">
+</head>
+
+<body>
+
+    <header>
+        <h1> REVISTA ESTELAR </h1>
+        <p> Lo más reciente del mundo del espectáculo. </p>
+    </header>
+
+    <nav>
+        <a href="https://linktr.ee/revista.estelar" target="_blank">Redes</a>
+        <a href="#correo">Correo</a>
+        <a href="#sugerencia">Sugerencias</a>
+    </nav>
+
+    <div id="sugerencia" class="modal">
+        <div class="modal-contenido">
+
+            <a href="#" class="cerrar">&times;</a>
+
+            <div id="formulario-sugerencia">
+                <h2>¡Queremos saber tu opinión!</h2>
+
+                <p>Envíanos una sugerencia para mejorar nuestra página.</p>
+
+                <textarea id="opinion" placeholder="Escribe tu mensaje aquí"></textarea>
+
+                <button onclick="enviarSugerencia()">Enviar</button>
+            </div>
+
+            <div id="mensaje-gracias" style="display: none;">
+                <h2>¡Gracias por tu sugerencia!</h2>
+                <p>Tomaremos en cuenta los comentarios.</p>
+                <a href="#" class="boton-cerrar" onclick="cerrarSugerencia()">Cerrar</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="correo" class="modal">
+        <div class="modal-contenido contacto">
+
+            <a href="#" class="cerrar">&times;</a>
+
+            <h2>¡Ayuda directa!</h2>
+
+            <p>Escribenos si tienes alguna duda o queja acerca de la página.</p>
+
+            <p class="correo">
+                revistaestelar@gmail.com
+            </p>
+
+            <a href="#" class="boton-cerrar">Cerrar</a>
+
+        </div>
+    </div>
+
+    <section class="inicio">
+        <h2>¿De qué trata?</h2>
+        <p>
+            Aquí podrás encontrar todas las noticias acerca de celebridades, cine, música y más.
+            <br> Interactua con más usuarios para compartir opiniones de manera anónima.
+        </p>
+    </section>
+
+    <section id="secciones">
+
+        <h2>Explora nuestras secciones</h2>
+
+        <div class="seccion">
+
+            <div class="opciones">
+                <img src="Imágenes/2026.jpg" alt="2026">
+                <h3> EL REVIEW DEL AÑO </h3>
+                <a href="lo-mejor-de-2026.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Celebridades.jpeg" alt="Celebridades">
+                <h3> LO NUEVO EN CELEBRIDADES </h3>
+                <a href="celebridades.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Alfombra.jpg" alt="Alfombra Roja">
+                <h3> ALFOMBRA ROJA </h3>
+                <a href="alfombra.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Curiosidades.jpg" alt="Curiosidades">
+                <h3> COSAS QUE NO SABÍAS </h3>
+                <a href="curiosidades.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Parejas.jpg" alt="Parejas">
+                <h3> PAREJAS Y RUPTURAS </h3>
+                <a href="parejas.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Polémicas.jpg" alt="Polémicas">
+                <h3> CONTROVERSIAS RECIENTES </h3>
+                <a href="polemicas.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Cine.jpg" alt="Cine">
+                <h3> LO MEJOR DEL CINE </h3>
+                <a href="cine.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Música.jpg" alt="Música">
+                <h3> MÚSICA MÁS ESCUCHADA </h3>
+                <a href="Música.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Anime.jpg" alt="Anime">
+                <h3> ANIMES POPULARES</h3>
+                <a href="que_prefieres.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Juegos.jpg" alt="Video Juegos">
+                <h3> VIDEO JUEGOS EN TENDENCIA </h3>
+                <a href="juegos.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Memes.jpg" alt="Memes">
+                <h3> MEMES MÁS VIRALES </h3>
+                <a href="memes.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Nostalgia.jpg" alt="Nostalgia">
+                <h3> HOY HACE 10 AÑOS </h3>
+                <a href="nostalgia.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Confesiones.jpg" alt="Confesiones">
+                <h3> GUARDA TU SECRETO </h3>
+                <a href="confesiones.html" class="boton">Entrar</a>
+            </div>
+
+            <div class="opciones">
+                <img src="Imágenes/Encuestas.jpg" alt="Encuestas">
+                <h3> ENCUESTA DE LA SEMANA </h3>
+                <a href="encuestas.html" class="boton">Entrar</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Revista Estelar · 2026</p>
+        <br>
+        <p>© Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+
+    <script>
+        function enviarSugerencia() {
+            var opinion = document.getElementById("opinion").value;
+
+            if (opinion.trim() != "") {
+                document.getElementById("formulario-sugerencia").style.display = "none";
+                document.getElementById("mensaje-gracias").style.display = "block";
+            }
+            else {
+                alert("No dejes el espacio vacío.");
+            }
+        }
+
+        function cerrarSugerencia() {
+            document.getElementById("formulario-sugerencia").style.display = "block";
+            document.getElementById("mensaje-gracias").style.display = "none";
+            document.getElementById("opinion").value = "";
+            window.location.hash = "";
+        }
+    </script>
+
+</html>

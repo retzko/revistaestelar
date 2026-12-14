@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<title>Confesiones | </title>
+<link rel="stylesheet" href="principalestilo.css">
+<link rel="icon" type="image/png" href="Imágenes/logo.png">
+<body>
+<header>
+<h1>Confesiones anónimas</h1>
+<p>Un foro para contar experiencias y conversar sin iniciar sesión.</p>
+</header>
+<nav>
+    <a href="index.html">Inicio</a>
+</nav>
+<main>
+<section><h2>Bienvenido al foro</h2>
+<p>Puedes escribir una experiencia, opinión o situación cotidiana de forma anónima.
+No necesitas crear una cuenta ni iniciar sesión. Las publicaciones y respuestas se muestran
+en este navegador.</p>
+<div class="notice">
+<h3>Reglas antes de publicar</h3>
+<ul>
+<li>
+<b>No escribas datos personales:</b>
+nombres completos, teléfonos, direcciones, contraseñas, ubicación, escuela, horarios ni
+nombres de usuario privados.</li>
+<li>No publiques fotos, capturas ni conversaciones privadas.</li>
+<li>No acuses ni señales a personas identificables.</li>
+<li>No difundas rumores como si fueran hechos.</li>
+<li>Todo debe escribirse con respeto: sin insultos, amenazas, discriminación ni humillaciones.</li>
+<li>Comparte historias que no pongan en riesgo tu privacidad ni la de alguien más.</li>
+</ul>
+<p>Si una publicación incumple estas reglas, no debe compartirse. Este foro es una demostración 
+escolar y no cuenta con moderación profesional.</p>
+</div>
+<h2>Escribe tu confesión</h2>
+<form id="postForm">
+<label for="postText">Tu publicación anónima</label>
+<textarea id="postText" maxlength="600" required placeholder="Cuenta tu experiencia sin incluir 
+datos personales..."></textarea>
+<div class="confirmacion">
+<label>
+<input type="checkbox" id="rulesCheck" required> 
+Confirmo que no incluí datos personales y que escribí con respeto.</label>
+<button type="submit">Publicar anónimamente</button>
+<p id="formMessage" aria-live="polite"></p>
+</div>
+</form>
+</section>
+<section>
+<h2>Publicaciones de la comunidad</h2>
+<p>Las publicaciones y respuestas agregadas se guardan solamente en este navegador.</p>
+<div id="posts">
+</div>
+</section>
+<script>
+const key="chis_forum_posts";
+const examples=
+[{id:1,text:"¿Qué opinan de cuando una tendencia cambia de repente y todo el mundo empieza a usar el mismo audio?",
+replies:["Me gusta ver cómo cada persona lo adapta."]
+},
+{
+id:2,text:"Cuando veo un rumor viral prefiero esperar antes de compartirlo. ¿Ustedes también verifican la información?",
+replies:["Sí, porque muchas publicaciones están fuera de contexto."]}];
+let posts;
+try
+{
+posts=JSON.parse(localStorage.getItem(key))||examples}catch(e)
+{posts=examples}
+const container=document.getElementById("posts");
+function save()
+{
+try{localStorage.setItem(key,JSON.stringify(posts))}catch(e){}}
+function render(){container.replaceChildren();if(!posts.length)
+{container.textContent="Todavía no hay publicaciones.";return}
+posts.slice().
+reverse().forEach(p=>{const box=document.createElement("div");
+box.className="post";const h=document.createElement("h3");
+h.textContent="Publicación anónima";const t=document.createElement("p");
+t.textContent=p.text;box.append(h,t);const rh=document.createElement("h4");
+rh.textContent="Respuestas";box.append(rh);(p.replies||[]).forEach(r=>
+{
+const x=document.createElement("div");
+x.className="reply";
+x.textContent=r;
+box.append(x)});
+const f=document.createElement("form"),
+ta=document.createElement("textarea"),
+check=document.createElement("input"),
+lab=document.createElement("label"),
+btn=document.createElement("button");
+ta.required=true;ta.maxLength=300;
+ta.placeholder="Escribe una respuesta respetuosa y sin datos personales...";
+check.type="checkbox";
+check.required=true;
+lab.append(check,document.createTextNode(" Mi respuesta respeta las reglas."));
+btn.textContent="Responder anónimamente";
+f.append(ta,lab,btn);
+f.addEventListener("submit",
+e=>{e.preventDefault();p.
+replies.push(ta.value.trim());save();render()});
+box.append(f);
+container.append(box)})}
+document.getElementById("postForm").addEventListener("submit",
+e=>{e.preventDefault();
+const text=document.getElementById("postText").value.trim();
+if(!text||!document.getElementById("rulesCheck").checked)return;
+posts.push({id:Date.now(),text,replies:[]});save();
+document.getElementById("postText").
+value="";
+document.getElementById("rulesCheck").
+checked=false;
+document.getElementById("formMessage").textContent="La publicación se agregó en este navegador.";
+render()});render();
+</script>
+</main>
+<footer>
+        <p>Revista Estelar · 2026</p>
+        <br>
+        <p>© Confesiones. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
